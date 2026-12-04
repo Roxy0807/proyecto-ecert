@@ -1,0 +1,25 @@
+{
+  "facturarCon": 2,
+  "titulares": [
+    {
+      "producto": "Certificado Digital SII - 1 año - Protegido",
+      "correo": "roxanachilet@gmail.com",
+      "nombres": "Luis",
+      "primerApellido": "Via",
+      "segundoApellido": "Chun",
+      "run": "16571510-1",
+      "serie": "600200350",
+      "telefono": "56992312547"
+    },
+    {
+      "producto": "Firma Electrónica Avanzada 3 años Notario + Sucursal + Dispositivo e-token + Protegido",
+      "correo": "roxanachilet@gmail.com",
+      "nombres": "Felipe",
+      "primerApellido": "Moral",
+      "segundoApellido": "Chun",
+      "run": "11451557-4",
+      "serie": "600200400",
+      "telefono": "56992312547"
+    }
+  ]
+}
