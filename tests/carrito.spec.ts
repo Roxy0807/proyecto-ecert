@@ -1,4 +1,4 @@
-import { test, expect } from '@playwright/test';
+import { expect, test } from './evidencia';
 import * as allure from 'allure-js-commons';
 import { leerTitulares } from './leer-datos';
 

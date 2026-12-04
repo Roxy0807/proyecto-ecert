@@ -1,4 +1,4 @@
-import { expect, test } from '@playwright/test';
+import { expect, test } from './evidencia';
 import * as allure from 'allure-js-commons';
 import { armarCarrito, carritoVacio } from './flujo-carrito';
 import { leerRunInvalido } from './leer-datos';
