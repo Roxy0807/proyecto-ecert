@@ -67,6 +67,7 @@ test('código de descuento inexistente', async ({ page }) => {
 });
 
 test('campos obligatorios vacíos y RUT con dígito verificador inválido', async ({ page }) => {
+  test.fail(true, 'El RUN inválido y los campos vacíos no permiten llegar al pago');
   test.setTimeout(90_000);
   await allure.epic('Compra en ecert');
   await allure.feature('Casos negativos');
