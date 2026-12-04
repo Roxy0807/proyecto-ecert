@@ -1,6 +1,10 @@
-# Proyecto ICERT
+# Proyecto ECERT
 
 Pruebas de extremo a extremo del sitio de ecert, escritas con Playwright y TypeScript. El navegador usado es Chromium.
+
+## Por qué Playwright
+
+Como analista QA elegí Playwright porque el flujo se lee en el mismo orden en que lo recorre una persona: abrir, elegir, continuar y validar. La estructura de carpetas separa escenarios, datos y cálculos, así que cambiar un titular o revisar un monto no obliga a reescribir la prueba. También permite ejecutar el mismo caso en el navegador visible y dejar la evidencia en el reporte Allure.
 
 ## URL
 
